@@ -6,7 +6,8 @@ trizen teamviewer
 ```
 * choose 2
 ```
-sudo teamviewer --daemon restart
+sudo teamviewer --daemon stop
+sudo teamviewer --daemon start
 
 teamviewer&
 ```
